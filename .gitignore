@@ -1,3 +1,5 @@
 node_modules/
 .wrangler/
 .dev.vars
+android/build/
+android/keystore-password.txt
