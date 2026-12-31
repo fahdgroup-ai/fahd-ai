@@ -181,6 +181,15 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
 
+    if (url.pathname === "/api/version") {
+      return json({
+        version_code: 1,
+        version_name: "1.0",
+        apk: "/fahd-ai.apk",
+        notes: "النسخة الأولى",
+      });
+    }
+
     if (url.pathname === "/api/health") {
       return json({ ok: true, model: MODEL });
     }
