@@ -12,3 +12,6 @@
 
 ## النشر
 أي push على `main` بينشر تلقائياً عبر Cloudflare Workers Builds، أو يدوياً `npx wrangler deploy`.
+
+---
+آخر تحديث: 2026-12-31 00:31 UTC
