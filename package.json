@@ -1,0 +1,6 @@
+{
+  "name": "fahd-ai",
+  "private": true,
+  "type": "module",
+  "devDependencies": { "wrangler": "^4" }
+}
